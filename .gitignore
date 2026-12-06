@@ -1,0 +1,11 @@
+# служебные файлы прототипа
+*.mjs
+shots/
+preview-*.png
+
+# исходники изображений
+assets/img/src-cover.webp
+
+# система
+.DS_Store
+Thumbs.db
