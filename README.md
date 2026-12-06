@@ -7,7 +7,9 @@
 
 ## Как посмотреть
 
-**Живая версия:** https://pelzdesign.github.io/vastu/
+**Живая версия:** https://pelzdesign.ru/vastu/
+
+Стенд для правок: https://pelzdesign.github.io/vastu/
 (панель блоков на публичной версии открывается через `?dev=1`).
 
 Локально:
